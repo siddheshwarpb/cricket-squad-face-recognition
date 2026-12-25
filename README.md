@@ -2,12 +2,50 @@
 
 **Tagline:** *See the face. Know the player.*
 
-PAVILION AI is an academic AIML computer-vision and full-stack sports-broadcast application that detects, aligns, quality-gates, and identifies Indian cricketers from uploaded images, public URLs, or single-frame webcam snapshots — with strict open-set rejection (*"Unknown: Umpire's Call"*) and a stadium-broadcast player dossier covering Test, ODI, and T20I statistics, records, personal-best moments, and latest news.
+PAVILION AI is an academic AIML computer-vision and full-stack sports-broadcast application that detects, aligns, quality-gates, and identifies Indian and international cricketers (87 enrolled players) from uploaded images, public URLs, or single-frame webcam snapshots — with strict open-set rejection (*"Unknown: Umpire's Call"*) and a stadium-broadcast player dossier covering Test, ODI, and T20I statistics, records, personal-best moments, and latest news.
 
 > **Academic Demo & Licence Notice:**
 > - **Local-first inference:** All face detection and embedding extraction runs locally via ONNX Runtime (`CPUExecutionProvider`). No external face-recognition APIs are called, and ordinary uploaded images are never persisted or logged.
 > - **InsightFace `buffalo_l` weights:** InsightFace code is MIT-licensed, while the pretrained `buffalo_l` model weights are licensed strictly for **non-commercial research purposes**.
 > - **Dataset provenance:** Public Kaggle cricket image datasets carry CC0 or Original Authors labels, but uploaders scraped web imagery without verifiable photographer attribution. Images are used strictly for academic evaluation.
+
+---
+
+## Quick Start: Clone & Run
+
+```bash
+# 1. Clone the repository & configure environment
+git clone https://github.com/siddheshwarpb/cricket-squad-face-recognition.git
+cd cricket-squad-face-recognition
+cp .env.example .env
+
+# 2. Set up Python 3.11 virtual environment & install backend dependencies
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r backend/requirements.txt
+
+# 3. Download datasets via Kaggle CLI (see Section 9 for Windows PowerShell & details)
+pip install kaggle
+kaggle datasets download -d omkarjc27/indian-cricketers-images -p data/raw/omkar_india --unzip
+kaggle datasets download -d omkarjc27/cricket-players-faces -p data/raw/omkar_faces --unzip
+kaggle datasets download -d aviratgupta/indian-cricketers-dataset -p data/raw/avirat --unzip
+kaggle datasets download -d ysthehurricane/all-indian-odi-and-test-cricketers-with-statistics -p data/raw/stats_seed --unzip
+
+# 4. Build cleaned crops, FAISS index, threshold, evaluation & player DB
+python backend/scripts/prepare_dataset.py --scope expanded
+python backend/scripts/promote_foreign_players.py
+python backend/scripts/create_splits.py
+python backend/scripts/build_dataset.py
+python backend/scripts/train_classifier.py
+python backend/scripts/evaluate_model.py
+PYTHONPATH=backend python -m app.db.seed_players
+
+# 5. Launch both Backend (port 8000) & Frontend (port 5173) with one command
+chmod +x run.sh
+./run.sh
+```
+
+> Open **http://127.0.0.1:5173** for the app and **http://127.0.0.1:8000/docs** for Swagger API docs. See [Section 9](#installation--execution-clone--run) for Windows PowerShell commands and `./run.sh --test`.
 
 ---
 
