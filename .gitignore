@@ -1,0 +1,42 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & Secrets
+.env
+.env.local
+backend/.env
+
+# Datasets & Model Binaries (Never commit datasets or model weights)
+data/raw/
+data/processed/
+data/splits/
+data/samples/
+*.npy
+*.npz
+*.faiss
+*.index
+*.onnx
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.bin
+*.zip
+backend/app/db/*.db
+*.sqlite
+*.sqlite3
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

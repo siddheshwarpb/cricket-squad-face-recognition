@@ -1,0 +1,42 @@
+{
+  "hardware": {
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "provider": "ONNX Runtime CPUExecutionProvider"
+  },
+  "benchmarks": [
+    {
+      "det_size": 640,
+      "images_tested": 15,
+      "images_detected": 15,
+      "detection_ms_mean": 145.61,
+      "embedding_ms_mean": 238.01,
+      "matching_ms_mean": 3.97,
+      "total_ms_mean": 387.59,
+      "total_ms_p95": 412.79,
+      "under_500ms": true
+    },
+    {
+      "det_size": 480,
+      "images_tested": 15,
+      "images_detected": 15,
+      "detection_ms_mean": 88.1,
+      "embedding_ms_mean": 224.85,
+      "matching_ms_mean": 4.57,
+      "total_ms_mean": 317.52,
+      "total_ms_p95": 352.02,
+      "under_500ms": true
+    },
+    {
+      "det_size": 320,
+      "images_tested": 15,
+      "images_detected": 15,
+      "detection_ms_mean": 37.31,
+      "embedding_ms_mean": 203.86,
+      "matching_ms_mean": 2.75,
+      "total_ms_mean": 243.93,
+      "total_ms_p95": 251.94,
+      "under_500ms": true
+    }
+  ]
+}

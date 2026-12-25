@@ -1,0 +1,454 @@
+{
+  "multi_face_group_photos": [
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/0061d197a2.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [],
+      "unknown_count": 0,
+      "low_quality_count": 2
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/0389b4a1bc.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [],
+      "unknown_count": 0,
+      "low_quality_count": 2
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/64f5826ff0.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [
+        "bhuvneshwar_kumar"
+      ],
+      "unknown_count": 0,
+      "low_quality_count": 1
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/67edab4c01.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [
+        "bhuvneshwar_kumar"
+      ],
+      "unknown_count": 1,
+      "low_quality_count": 0
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/7318dbb499.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [],
+      "unknown_count": 0,
+      "low_quality_count": 2
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/75ea0682cb.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [],
+      "unknown_count": 0,
+      "low_quality_count": 2
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/852b137411.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [],
+      "unknown_count": 0,
+      "low_quality_count": 2
+    },
+    {
+      "image_path": "data/raw/omkar_india/images/bhuvneshwar_kumar/9df5df9ab0.jpg",
+      "folder_label": "bhuvneshwar_kumar",
+      "faces_detected": 2,
+      "identified": [],
+      "unknown_count": 0,
+      "low_quality_count": 2
+    }
+  ],
+  "degradation_stress_tests": [
+    {
+      "expected_player": "ajinkya_rahane",
+      "clean": [
+        {
+          "face_id": 0,
+          "status": "identified",
+          "player": "ajinkya_rahane",
+          "similarity": 0.5385,
+          "margin": 0.222,
+          "warnings": []
+        }
+      ],
+      "heavy_blur": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus."
+          ],
+          "bbox": [
+            389,
+            100,
+            189,
+            209
+          ]
+        }
+      ],
+      "very_dark": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Slight motion blur or soft focus detected.",
+            "Face region is very dark / underexposed.",
+            "Very low facial contrast."
+          ],
+          "bbox": [
+            389,
+            92,
+            192,
+            219
+          ]
+        }
+      ],
+      "tiny_resolution": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Face region is too small or clipped at the image edge."
+          ],
+          "bbox": [
+            21,
+            5,
+            10,
+            11
+          ]
+        }
+      ],
+      "rotated_45deg": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Head is strongly tilted (-51\u00b0)."
+          ],
+          "bbox": [
+            228,
+            126,
+            229,
+            209
+          ]
+        }
+      ]
+    },
+    {
+      "expected_player": "anil_kumble",
+      "clean": [
+        {
+          "face_id": 0,
+          "status": "identified",
+          "player": "anil_kumble",
+          "similarity": 0.6293,
+          "margin": 0.3262,
+          "warnings": []
+        }
+      ],
+      "heavy_blur": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus."
+          ],
+          "bbox": [
+            56,
+            39,
+            60,
+            68
+          ]
+        }
+      ],
+      "very_dark": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus.",
+            "Face region is very dark / underexposed.",
+            "Very low facial contrast."
+          ],
+          "bbox": [
+            59,
+            33,
+            60,
+            86
+          ]
+        }
+      ],
+      "tiny_resolution": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Face resolution is very low (18x25px); move closer or use a higher-resolution photo."
+          ],
+          "bbox": [
+            17,
+            10,
+            18,
+            25
+          ]
+        }
+      ],
+      "rotated_45deg": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Head is strongly tilted (-46\u00b0).",
+            "Partial side-profile pose detected."
+          ],
+          "bbox": [
+            29,
+            37,
+            79,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "expected_player": "axar_patel",
+      "clean": [
+        {
+          "face_id": 0,
+          "status": "identified",
+          "player": "axar_patel",
+          "similarity": 0.7473,
+          "margin": 0.5207,
+          "warnings": []
+        }
+      ],
+      "heavy_blur": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus."
+          ],
+          "bbox": [
+            114,
+            70,
+            108,
+            129
+          ]
+        }
+      ],
+      "very_dark": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Slight motion blur or soft focus detected.",
+            "Face region is very dark / underexposed.",
+            "Very low facial contrast."
+          ],
+          "bbox": [
+            115,
+            60,
+            106,
+            141
+          ]
+        }
+      ],
+      "tiny_resolution": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Face resolution is very low (14x16px); move closer or use a higher-resolution photo."
+          ],
+          "bbox": [
+            14,
+            9,
+            14,
+            16
+          ]
+        }
+      ],
+      "rotated_45deg": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Head is strongly tilted (-53\u00b0).",
+            "Partial side-profile pose detected."
+          ],
+          "bbox": [
+            14,
+            119,
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "expected_player": "bhuvneshwar_kumar",
+      "clean": [
+        {
+          "face_id": 0,
+          "status": "identified",
+          "player": "bhuvneshwar_kumar",
+          "similarity": 0.7071,
+          "margin": 0.4316,
+          "warnings": []
+        }
+      ],
+      "heavy_blur": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus."
+          ],
+          "bbox": [
+            295,
+            209,
+            98,
+            129
+          ]
+        }
+      ],
+      "very_dark": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus.",
+            "Face region is very dark / underexposed.",
+            "Very low facial contrast."
+          ],
+          "bbox": [
+            293,
+            205,
+            94,
+            141
+          ]
+        }
+      ],
+      "tiny_resolution": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Face region is too small or clipped at the image edge."
+          ],
+          "bbox": [
+            18,
+            12,
+            5,
+            8
+          ]
+        }
+      ],
+      "rotated_45deg": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Head is strongly tilted (-44\u00b0).",
+            "Extreme side-profile angle; both eyes and nose bridge should be clearer."
+          ],
+          "bbox": [
+            283,
+            264,
+            122,
+            114
+          ]
+        }
+      ]
+    },
+    {
+      "expected_player": "cheteshwar_pujara",
+      "clean": [
+        {
+          "face_id": 0,
+          "status": "identified",
+          "player": "cheteshwar_pujara",
+          "similarity": 0.6073,
+          "margin": 0.3656,
+          "warnings": []
+        }
+      ],
+      "heavy_blur": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus.",
+            "Moderate occlusion or headgear (cap/helmet/sunglasses) may affect accuracy."
+          ],
+          "bbox": [
+            381,
+            137,
+            143,
+            178
+          ]
+        }
+      ],
+      "very_dark": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Image appears severely blurred or out of focus.",
+            "Face region is very dark / underexposed.",
+            "Very low facial contrast."
+          ],
+          "bbox": [
+            376,
+            134,
+            153,
+            198
+          ]
+        }
+      ],
+      "tiny_resolution": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Face region is too small or clipped at the image edge."
+          ],
+          "bbox": [
+            20,
+            7,
+            8,
+            10
+          ]
+        }
+      ],
+      "rotated_45deg": [
+        {
+          "face_id": 0,
+          "status": "low_quality",
+          "warnings": [
+            "Head is strongly tilted (-41\u00b0).",
+            "Extreme side-profile angle; both eyes and nose bridge should be clearer."
+          ],
+          "bbox": [
+            120,
+            229,
+            188,
+            181
+          ]
+        }
+      ]
+    }
+  ]
+}

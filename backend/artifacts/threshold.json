@@ -1,0 +1,251 @@
+{
+  "min_similarity": 0.33,
+  "min_margin": 0.07,
+  "val_tar": 0.9922,
+  "val_frr": 0.0078,
+  "val_far": 0.0,
+  "val_tnr": 1.0,
+  "objective": 0.9962,
+  "reference_065_comparison": {
+    "threshold": 0.65,
+    "val_frr": 0.2314,
+    "val_far": 0.0,
+    "note": "Demonstrates why 0.65 is overly strict for ArcFace cosine similarity across poses."
+  },
+  "calibration": {
+    "enabled": true,
+    "method": "platt_logistic_on_val_similarity_and_margin",
+    "coef_similarity": 7.754431,
+    "coef_margin": 6.890578,
+    "intercept": -4.821882
+  },
+  "threshold_curve": [
+    {
+      "threshold": 0.15,
+      "tar": 0.9922,
+      "frr": 0.0,
+      "far": 0.9837,
+      "tnr": 0.0163,
+      "open_set_balanced_acc": 0.5042
+    },
+    {
+      "threshold": 0.175,
+      "tar": 0.9922,
+      "frr": 0.0,
+      "far": 0.9348,
+      "tnr": 0.0652,
+      "open_set_balanced_acc": 0.5287
+    },
+    {
+      "threshold": 0.2,
+      "tar": 0.9922,
+      "frr": 0.0,
+      "far": 0.837,
+      "tnr": 0.163,
+      "open_set_balanced_acc": 0.5776
+    },
+    {
+      "threshold": 0.225,
+      "tar": 0.9922,
+      "frr": 0.0,
+      "far": 0.6467,
+      "tnr": 0.3533,
+      "open_set_balanced_acc": 0.6727
+    },
+    {
+      "threshold": 0.25,
+      "tar": 0.9922,
+      "frr": 0.0039,
+      "far": 0.3478,
+      "tnr": 0.6522,
+      "open_set_balanced_acc": 0.8222
+    },
+    {
+      "threshold": 0.275,
+      "tar": 0.9922,
+      "frr": 0.0039,
+      "far": 0.2065,
+      "tnr": 0.7935,
+      "open_set_balanced_acc": 0.8928
+    },
+    {
+      "threshold": 0.3,
+      "tar": 0.9922,
+      "frr": 0.0078,
+      "far": 0.1141,
+      "tnr": 0.8859,
+      "open_set_balanced_acc": 0.939
+    },
+    {
+      "threshold": 0.325,
+      "tar": 0.9922,
+      "frr": 0.0078,
+      "far": 0.0217,
+      "tnr": 0.9783,
+      "open_set_balanced_acc": 0.9852
+    },
+    {
+      "threshold": 0.35,
+      "tar": 0.9922,
+      "frr": 0.0078,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9961
+    },
+    {
+      "threshold": 0.375,
+      "tar": 0.9922,
+      "frr": 0.0078,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9961
+    },
+    {
+      "threshold": 0.4,
+      "tar": 0.9882,
+      "frr": 0.0118,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9941
+    },
+    {
+      "threshold": 0.425,
+      "tar": 0.9804,
+      "frr": 0.0196,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9902
+    },
+    {
+      "threshold": 0.45,
+      "tar": 0.9804,
+      "frr": 0.0196,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9902
+    },
+    {
+      "threshold": 0.475,
+      "tar": 0.9686,
+      "frr": 0.0314,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9843
+    },
+    {
+      "threshold": 0.5,
+      "tar": 0.9686,
+      "frr": 0.0314,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9843
+    },
+    {
+      "threshold": 0.525,
+      "tar": 0.9647,
+      "frr": 0.0353,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9824
+    },
+    {
+      "threshold": 0.55,
+      "tar": 0.9529,
+      "frr": 0.0471,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9765
+    },
+    {
+      "threshold": 0.575,
+      "tar": 0.9255,
+      "frr": 0.0745,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9627
+    },
+    {
+      "threshold": 0.6,
+      "tar": 0.8902,
+      "frr": 0.1098,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9451
+    },
+    {
+      "threshold": 0.625,
+      "tar": 0.8353,
+      "frr": 0.1647,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.9176
+    },
+    {
+      "threshold": 0.65,
+      "tar": 0.7686,
+      "frr": 0.2314,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.8843
+    },
+    {
+      "threshold": 0.675,
+      "tar": 0.702,
+      "frr": 0.298,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.851
+    },
+    {
+      "threshold": 0.7,
+      "tar": 0.6039,
+      "frr": 0.3961,
+      "far": 0.0,
+      "tnr": 1.0,
+      "open_set_balanced_acc": 0.802
+    }
+  ],
+  "scoring_mode": "cosine_gallery_top3",
+  "classifier_comparisons_val": [
+    {
+      "name": "cosine_prototype",
+      "label": "Cosine Similarity (FAISS Prototypes)",
+      "features": "ArcFace 512-d L2",
+      "val_top1_acc": 0.9922,
+      "val_macro_f1": 0.9929,
+      "supports_incremental_enrol": true
+    },
+    {
+      "name": "cosine_gallery_top3",
+      "label": "Cosine Similarity (FAISS Gallery Top-3)",
+      "features": "ArcFace 512-d L2",
+      "val_top1_acc": 0.9922,
+      "val_macro_f1": 0.9929,
+      "supports_incremental_enrol": true
+    },
+    {
+      "name": "svm_rbf",
+      "label": "SVM (RBF Kernel on 512-d Embeddings)",
+      "features": "ArcFace 512-d L2",
+      "val_top1_acc": 0.9882,
+      "val_macro_f1": 0.993,
+      "supports_incremental_enrol": false
+    },
+    {
+      "name": "logistic_regression",
+      "label": "Logistic Regression (512-d Embeddings)",
+      "features": "ArcFace 512-d L2",
+      "val_top1_acc": 0.9922,
+      "val_macro_f1": 0.9959,
+      "supports_incremental_enrol": false
+    },
+    {
+      "name": "hog_svm_baseline",
+      "label": "HOG + Linear SVM (Handcrafted Baseline)",
+      "features": "HOG 1764-d (64x64)",
+      "val_top1_acc": 0.2863,
+      "val_macro_f1": 0.1901,
+      "supports_incremental_enrol": false
+    }
+  ]
+}

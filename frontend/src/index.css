@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0f2042;
+    color: #f8fafc;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  /* Tabular numerals for broadcast stats and metrics */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle pitch turf & seam grid texture at very low opacity */
+.stadium-pitch-bg {
+  background-color: #0f2042;
+  background-image:
+    radial-gradient(ellipse 85% 50% at 50% 0%, rgba(56, 189, 248, 0.16), transparent 72%),
+    linear-gradient(180deg, #132852 0%, #0f2042 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 1px,
+      transparent 64px
+    );
+}
+
+/* Broadcast angled lower-third clip */
+.lower-third-clip {
+  clip-path: polygon(0 0, 97% 0, 100% 100%, 0% 100%);
+}
+
+/* Custom cricket cursor active class */
+body.cricket-cursor-enabled,
+body.cricket-cursor-enabled button,
+body.cricket-cursor-enabled a,
+body.cricket-cursor-enabled [role="button"] {
+  cursor: none !important;
+}
+
+body.cricket-cursor-enabled input,
+body.cricket-cursor-enabled textarea,
+body.cricket-cursor-enabled select {
+  cursor: text !important;
+}
+
+/* Broadcast ticker animation */
+@keyframes ticker-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-marquee 280s linear infinite;
+}
+
+.ticker-wrap:hover .animate-ticker {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+}

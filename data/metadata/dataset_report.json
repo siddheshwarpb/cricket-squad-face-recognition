@@ -1,0 +1,979 @@
+{
+  "scope": "indian_and_international",
+  "raw_corpus_overview": {
+    "omkar_india": {
+      "folders": 15,
+      "total_files": 576,
+      "extensions": {
+        ".jpg": 576
+      },
+      "source_url": "https://www.kaggle.com/datasets/omkarjc27/indian-cricketers-images",
+      "licence": "CC0 / Original Authors (scraped from web; attribution unverified)"
+    },
+    "omkar_faces": {
+      "folders": 67,
+      "total_files": 995,
+      "extensions": {
+        ".jpg": 995
+      },
+      "source_url": "https://www.kaggle.com/datasets/omkarjc27/cricket-players-faces",
+      "licence": "Original Authors (scraped from web; non-commercial academic use)"
+    },
+    "avirat": {
+      "folders": 324,
+      "total_files": 7687,
+      "extensions": {
+        ".jpg": 7079,
+        ".jpeg": 351,
+        ".png": 236,
+        ".gif": 17,
+        ".bmp": 1,
+        ".jfif": 3
+      },
+      "source_url": "https://www.kaggle.com/datasets/aviratgupta/indian-cricketers-dataset",
+      "licence": "Kaggle Default / Unspecified (web-collected; academic use only)"
+    }
+  },
+  "scanned_files_in_scope": 3181,
+  "enrolled_players_count": 87,
+  "excluded_players_count": 1,
+  "unknown_identities_count": 32,
+  "unknown_usable_images": 397,
+  "total_usable_indian_images": 1278,
+  "formats": {
+    "JPEG": 2730,
+    "PNG": 74
+  },
+  "dimensions_summary": {
+    "min_width": 128,
+    "max_width": 5076,
+    "median_width": 640,
+    "min_height": 123,
+    "max_height": 3704,
+    "median_height": 495
+  },
+  "face_status_counts": {
+    "multi_face_flagged": 332,
+    "single_face": 2439,
+    "no_face": 33,
+    "invalid_image": 2
+  },
+  "quality_status_counts": {
+    "manual_review": 332,
+    "usable": 1411,
+    "low_quality": 329,
+    "usable_with_warnings": 396,
+    "duplicate_excluded": 303,
+    "unusable": 33,
+    "invalid_image": 2
+  },
+  "quality_variation": {
+    "blur_laplacian_p10_p50_p90": [
+      164.94,
+      412.09,
+      1015.18
+    ],
+    "brightness_p10_p50_p90": [
+      72.25,
+      102.96,
+      141.5
+    ],
+    "face_min_px_p10_p50_p90": [
+      47.0,
+      103.0,
+      229.2
+    ],
+    "yaw_proxy_p10_p50_p90": [
+      0.015,
+      0.112,
+      0.411
+    ]
+  },
+  "spelling_variants_merged": {
+    "bhuvneshwar_kumar": [
+      "avirat:Bhuvneshwar Kumar",
+      "omkar_faces:bhuvneshwar_kumar",
+      "omkar_india:bhuvneshwar_kumar"
+    ],
+    "dinesh_karthik": [
+      "avirat:Dinesh Karthik",
+      "omkar_faces:dinesh_karthik",
+      "omkar_india:dinesh_karthik"
+    ],
+    "hardik_pandya": [
+      "avirat:Hardik Pandya",
+      "omkar_faces:hardik_pandya",
+      "omkar_india:hardik_pandya"
+    ],
+    "jasprit_bumrah": [
+      "avirat:Jasprit Bumrah",
+      "omkar_faces:jasprit_bumrah",
+      "omkar_india:jasprit_bumrah"
+    ],
+    "kedar_jadhav": [
+      "avirat:Kedar Jadhav",
+      "omkar_india:kedar_jadhav"
+    ],
+    "kl_rahul": [
+      "avirat:KL Rahul",
+      "omkar_faces:k._l._rahul",
+      "omkar_india:k._l._rahul"
+    ],
+    "kuldeep_yadav": [
+      "avirat:Kuldeep Yadav",
+      "omkar_faces:kuldeep_yadav",
+      "omkar_india:kuldeep_yadav"
+    ],
+    "mohammed_shami": [
+      "avirat:Mohammed Shami",
+      "omkar_india:mohammed_shami"
+    ],
+    "ms_dhoni": [
+      "avirat:M.S. Dhoni1",
+      "omkar_faces:ms_dhoni",
+      "omkar_india:ms_dhoni"
+    ],
+    "ravindra_jadeja": [
+      "avirat:Ravindra Jadeja",
+      "omkar_faces:ravindra_jadeja",
+      "omkar_india:ravindra_jadeja"
+    ],
+    "rohit_sharma": [
+      "avirat:Rohit Sharma",
+      "omkar_faces:rohit_sharma",
+      "omkar_india:rohit_sharma"
+    ],
+    "shikhar_dhawan": [
+      "avirat:Shikhar Dhawan",
+      "omkar_faces:shikhar_dhawan",
+      "omkar_india:shikhar_dhawan"
+    ],
+    "vijay_shankar": [
+      "avirat:Vijay Shankar",
+      "omkar_faces:vijay_shankar",
+      "omkar_india:vijay_shankar"
+    ],
+    "virat_kohli": [
+      "avirat:Virat Kohli",
+      "omkar_faces:virat_kohli",
+      "omkar_india:virat_kohli"
+    ],
+    "yuzvendra_chahal": [
+      "avirat:Yuzvendra Chahal",
+      "omkar_india:yuzvendra_chahal"
+    ]
+  },
+  "detector_comparison": {
+    "sample_size": 40,
+    "scrfd": {
+      "images_with_face": 39,
+      "detection_rate": 0.975,
+      "mean_ms": 122.51
+    },
+    "haar_cascade_baseline": {
+      "images_with_face": 31,
+      "detection_rate": 0.775,
+      "mean_ms": 58.76
+    },
+    "selection_rationale": "SCRFD (InsightFace buffalo_l) provides 5-point landmarks for similarity-transform alignment, handles profile/cap/helmet poses reliably, and runs on ONNX Runtime CPU under Apache/MIT code (pretrained buffalo_l weights are non-commercial research only)."
+  },
+  "enrolled_players": [
+    {
+      "slug": "adam_zampa",
+      "name": "Adam Zampa",
+      "country": "Australia",
+      "usable_images": 13,
+      "is_core_15": false
+    },
+    {
+      "slug": "adil_rashid",
+      "name": "Adil Rashid",
+      "country": "England",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "ajinkya_rahane",
+      "name": "Ajinkya Rahane",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "alex_carey",
+      "name": "Alex Carey",
+      "country": "Australia",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "andre_russell",
+      "name": "Andre Russell",
+      "country": "West Indies",
+      "usable_images": 9,
+      "is_core_15": false
+    },
+    {
+      "slug": "angelo_mathews",
+      "name": "Angelo Mathews",
+      "country": "Sri Lanka",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "anil_kumble",
+      "name": "Anil Kumble",
+      "country": "India",
+      "usable_images": 22,
+      "is_core_15": false
+    },
+    {
+      "slug": "anrich_nortje",
+      "name": "Anrich Nortje",
+      "country": "South Africa",
+      "usable_images": 11,
+      "is_core_15": false
+    },
+    {
+      "slug": "ashish_nehra",
+      "name": "Ashish Nehra",
+      "country": "India",
+      "usable_images": 20,
+      "is_core_15": false
+    },
+    {
+      "slug": "axar_patel",
+      "name": "Axar Patel",
+      "country": "India",
+      "usable_images": 20,
+      "is_core_15": false
+    },
+    {
+      "slug": "ben_stokes",
+      "name": "Ben Stokes",
+      "country": "England",
+      "usable_images": 11,
+      "is_core_15": false
+    },
+    {
+      "slug": "bhuvneshwar_kumar",
+      "name": "Bhuvneshwar Kumar",
+      "country": "India",
+      "usable_images": 46,
+      "is_core_15": true
+    },
+    {
+      "slug": "cheteshwar_pujara",
+      "name": "Cheteshwar Pujara",
+      "country": "India",
+      "usable_images": 19,
+      "is_core_15": false
+    },
+    {
+      "slug": "dale_steyn",
+      "name": "Dale Steyn",
+      "country": "South Africa",
+      "usable_images": 13,
+      "is_core_15": false
+    },
+    {
+      "slug": "david_warner",
+      "name": "David Warner",
+      "country": "Australia",
+      "usable_images": 14,
+      "is_core_15": false
+    },
+    {
+      "slug": "deepak_chahar",
+      "name": "Deepak Chahar",
+      "country": "India",
+      "usable_images": 18,
+      "is_core_15": false
+    },
+    {
+      "slug": "dinesh_karthik",
+      "name": "Dinesh Karthik",
+      "country": "India",
+      "usable_images": 41,
+      "is_core_15": true
+    },
+    {
+      "slug": "eoin_morgan",
+      "name": "Eoin Morgan",
+      "country": "England",
+      "usable_images": 15,
+      "is_core_15": false
+    },
+    {
+      "slug": "gautam_gambhir",
+      "name": "Gautam Gambhir",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "gulbadin_naib",
+      "name": "Gulbadin Naib",
+      "country": "Afghanistan",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "harbhajan_singh",
+      "name": "Harbhajan Singh",
+      "country": "India",
+      "usable_images": 18,
+      "is_core_15": false
+    },
+    {
+      "slug": "hardik_pandya",
+      "name": "Hardik Pandya",
+      "country": "India",
+      "usable_images": 37,
+      "is_core_15": true
+    },
+    {
+      "slug": "imam_ul_haq",
+      "name": "Imam Ul Haq",
+      "country": "Pakistan",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "irfan_pathan",
+      "name": "Irfan Pathan",
+      "country": "India",
+      "usable_images": 22,
+      "is_core_15": false
+    },
+    {
+      "slug": "ishan_kishan",
+      "name": "Ishan Kishan",
+      "country": "India",
+      "usable_images": 20,
+      "is_core_15": false
+    },
+    {
+      "slug": "ishant_sharma",
+      "name": "Ishant Sharma",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "isuru_udana",
+      "name": "Isuru Udana",
+      "country": "Sri Lanka",
+      "usable_images": 9,
+      "is_core_15": false
+    },
+    {
+      "slug": "jason_behrendorff",
+      "name": "Jason Behrendorff",
+      "country": "Australia",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "jason_holder",
+      "name": "Jason Holder",
+      "country": "West Indies",
+      "usable_images": 9,
+      "is_core_15": false
+    },
+    {
+      "slug": "jason_roy",
+      "name": "Jason Roy",
+      "country": "England",
+      "usable_images": 11,
+      "is_core_15": false
+    },
+    {
+      "slug": "jasprit_bumrah",
+      "name": "Jasprit Bumrah",
+      "country": "India",
+      "usable_images": 34,
+      "is_core_15": true
+    },
+    {
+      "slug": "jeevan_mendis",
+      "name": "Jeevan Mendis",
+      "country": "Sri Lanka",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "jhulan_goswami",
+      "name": "Jhulan Goswami",
+      "country": "India",
+      "usable_images": 16,
+      "is_core_15": false
+    },
+    {
+      "slug": "joe_root",
+      "name": "Joe Root",
+      "country": "England",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "jp_duminy",
+      "name": "Jp Duminy",
+      "country": "South Africa",
+      "usable_images": 9,
+      "is_core_15": false
+    },
+    {
+      "slug": "kane_williamson",
+      "name": "Kane Williamson",
+      "country": "New Zealand",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "kapil_dev",
+      "name": "Kapil Dev",
+      "country": "India",
+      "usable_images": 18,
+      "is_core_15": false
+    },
+    {
+      "slug": "kedar_jadhav",
+      "name": "Kedar Jadhav",
+      "country": "India",
+      "usable_images": 32,
+      "is_core_15": true
+    },
+    {
+      "slug": "kemar_roach",
+      "name": "Kemar Roach",
+      "country": "West Indies",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "kl_rahul",
+      "name": "KL Rahul",
+      "country": "India",
+      "usable_images": 50,
+      "is_core_15": true
+    },
+    {
+      "slug": "kuldeep_yadav",
+      "name": "Kuldeep Yadav",
+      "country": "India",
+      "usable_images": 40,
+      "is_core_15": true
+    },
+    {
+      "slug": "kusal_perera",
+      "name": "Kusal Perera",
+      "country": "Sri Lanka",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "lasith_malinga",
+      "name": "Lasith Malinga",
+      "country": "Sri Lanka",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "marcus_stoinis",
+      "name": "Marcus Stoinis",
+      "country": "Australia",
+      "usable_images": 9,
+      "is_core_15": false
+    },
+    {
+      "slug": "mitchell_starc",
+      "name": "Mitchell Starc",
+      "country": "Australia",
+      "usable_images": 11,
+      "is_core_15": false
+    },
+    {
+      "slug": "moeen_ali",
+      "name": "Moeen Ali",
+      "country": "England",
+      "usable_images": 16,
+      "is_core_15": false
+    },
+    {
+      "slug": "mohammad_hafeez",
+      "name": "Mohammad Hafeez",
+      "country": "Pakistan",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "mohammed_shami",
+      "name": "Mohammed Shami",
+      "country": "India",
+      "usable_images": 28,
+      "is_core_15": true
+    },
+    {
+      "slug": "mohammed_siraj",
+      "name": "Mohammed Siraj",
+      "country": "India",
+      "usable_images": 15,
+      "is_core_15": false
+    },
+    {
+      "slug": "ms_dhoni",
+      "name": "MS Dhoni",
+      "country": "India",
+      "usable_images": 50,
+      "is_core_15": true
+    },
+    {
+      "slug": "mujeeb_ur_rahman",
+      "name": "Mujeeb Ur Rahman",
+      "country": "Afghanistan",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "nathan_coulter_nile",
+      "name": "Nathan Coulter Nile",
+      "country": "Australia",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "pat_cummins",
+      "name": "Pat Cummins",
+      "country": "Australia",
+      "usable_images": 11,
+      "is_core_15": false
+    },
+    {
+      "slug": "prithvi_shaw",
+      "name": "Prithvi Shaw",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "rahul_dravid",
+      "name": "Rahul Dravid",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "rashid_khan",
+      "name": "Rashid Khan",
+      "country": "Afghanistan",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "ravichandran_ashwin",
+      "name": "Ravichandran Ashwin",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "ravindra_jadeja",
+      "name": "Ravindra Jadeja",
+      "country": "India",
+      "usable_images": 49,
+      "is_core_15": true
+    },
+    {
+      "slug": "rishabh_pant",
+      "name": "Rishabh Pant",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "rohit_sharma",
+      "name": "Rohit Sharma",
+      "country": "India",
+      "usable_images": 51,
+      "is_core_15": true
+    },
+    {
+      "slug": "ross_taylor",
+      "name": "Ross Taylor",
+      "country": "New Zealand",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "sachin_tendulkar",
+      "name": "Sachin Tendulkar",
+      "country": "India",
+      "usable_images": 17,
+      "is_core_15": false
+    },
+    {
+      "slug": "sanju_samson",
+      "name": "Sanju Samson",
+      "country": "India",
+      "usable_images": 22,
+      "is_core_15": false
+    },
+    {
+      "slug": "shakib_al_hasan",
+      "name": "Shakib Al Hasan",
+      "country": "Bangladesh",
+      "usable_images": 13,
+      "is_core_15": false
+    },
+    {
+      "slug": "shardul_thakur",
+      "name": "Shardul Thakur",
+      "country": "India",
+      "usable_images": 23,
+      "is_core_15": false
+    },
+    {
+      "slug": "shikhar_dhawan",
+      "name": "Shikhar Dhawan",
+      "country": "India",
+      "usable_images": 43,
+      "is_core_15": true
+    },
+    {
+      "slug": "shoaib_malik",
+      "name": "Shoaib Malik",
+      "country": "Pakistan",
+      "usable_images": 10,
+      "is_core_15": false
+    },
+    {
+      "slug": "shreyas_iyer",
+      "name": "Shreyas Iyer",
+      "country": "India",
+      "usable_images": 20,
+      "is_core_15": false
+    },
+    {
+      "slug": "shubman_gill",
+      "name": "Shubman Gill",
+      "country": "India",
+      "usable_images": 17,
+      "is_core_15": false
+    },
+    {
+      "slug": "smriti_mandhana",
+      "name": "Smriti Mandhana",
+      "country": "India",
+      "usable_images": 18,
+      "is_core_15": false
+    },
+    {
+      "slug": "sourav_ganguly",
+      "name": "Sourav Ganguly",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "steve_smith",
+      "name": "Steve Smith",
+      "country": "Australia",
+      "usable_images": 10,
+      "is_core_15": false
+    },
+    {
+      "slug": "sunil_gavaskar",
+      "name": "Sunil Gavaskar",
+      "country": "India",
+      "usable_images": 19,
+      "is_core_15": false
+    },
+    {
+      "slug": "suresh_raina",
+      "name": "Suresh Raina",
+      "country": "India",
+      "usable_images": 22,
+      "is_core_15": false
+    },
+    {
+      "slug": "suryakumar_yadav",
+      "name": "Suryakumar Yadav",
+      "country": "India",
+      "usable_images": 18,
+      "is_core_15": false
+    },
+    {
+      "slug": "thisara_perera",
+      "name": "Thisara Perera",
+      "country": "Sri Lanka",
+      "usable_images": 8,
+      "is_core_15": false
+    },
+    {
+      "slug": "tom_curran",
+      "name": "Tom Curran",
+      "country": "England",
+      "usable_images": 12,
+      "is_core_15": false
+    },
+    {
+      "slug": "trent_boult",
+      "name": "Trent Boult",
+      "country": "New Zealand",
+      "usable_images": 10,
+      "is_core_15": false
+    },
+    {
+      "slug": "umesh_yadav",
+      "name": "Umesh Yadav",
+      "country": "India",
+      "usable_images": 18,
+      "is_core_15": false
+    },
+    {
+      "slug": "vijay_shankar",
+      "name": "Vijay Shankar",
+      "country": "India",
+      "usable_images": 31,
+      "is_core_15": true
+    },
+    {
+      "slug": "virat_kohli",
+      "name": "Virat Kohli",
+      "country": "India",
+      "usable_images": 54,
+      "is_core_15": true
+    },
+    {
+      "slug": "virender_sehwag",
+      "name": "Virender Sehwag",
+      "country": "India",
+      "usable_images": 21,
+      "is_core_15": false
+    },
+    {
+      "slug": "vvs_laxman",
+      "name": "VVS Laxman",
+      "country": "India",
+      "usable_images": 16,
+      "is_core_15": false
+    },
+    {
+      "slug": "washington_sundar",
+      "name": "Washington Sundar",
+      "country": "India",
+      "usable_images": 16,
+      "is_core_15": false
+    },
+    {
+      "slug": "yuvraj_singh",
+      "name": "Yuvraj Singh",
+      "country": "India",
+      "usable_images": 20,
+      "is_core_15": false
+    },
+    {
+      "slug": "yuzvendra_chahal",
+      "name": "Yuzvendra Chahal",
+      "country": "India",
+      "usable_images": 29,
+      "is_core_15": true
+    },
+    {
+      "slug": "zaheer_khan",
+      "name": "Zaheer Khan",
+      "country": "India",
+      "usable_images": 20,
+      "is_core_15": false
+    }
+  ],
+  "excluded_players": [
+    {
+      "slug": "harmanpreet_kaur",
+      "name": "Harmanpreet Kaur",
+      "usable_images": 14,
+      "reason": "Below minimum enrolment threshold (14 < 15 usable faces)",
+      "breakdown": {
+        "multi_face_flagged": 2,
+        "low_quality": 2,
+        "duplicate": 2
+      }
+    }
+  ],
+  "unknown_identities": [
+    {
+      "slug": "aaron_finch",
+      "name": "Aaron Finch",
+      "usable_images": 7
+    },
+    {
+      "slug": "ajay_jadeja",
+      "name": "Ajay Jadeja",
+      "usable_images": 18
+    },
+    {
+      "slug": "ajit_agarkar",
+      "name": "Ajit Agarkar",
+      "usable_images": 21
+    },
+    {
+      "slug": "ambati_rayudu",
+      "name": "Ambati Rayudu",
+      "usable_images": 22
+    },
+    {
+      "slug": "amit_mishra",
+      "name": "Amit Mishra",
+      "usable_images": 21
+    },
+    {
+      "slug": "avishka_fernando",
+      "name": "Avishka Fernando",
+      "usable_images": 6
+    },
+    {
+      "slug": "babar_azam",
+      "name": "Babar Azam",
+      "usable_images": 6
+    },
+    {
+      "slug": "chris_morris",
+      "name": "Chris Morris",
+      "usable_images": 5
+    },
+    {
+      "slug": "deep_dasgupta",
+      "name": "Deep Dasgupta",
+      "usable_images": 14
+    },
+    {
+      "slug": "dinesh_mongia",
+      "name": "Dinesh Mongia",
+      "usable_images": 18
+    },
+    {
+      "slug": "faf_du_plessis",
+      "name": "Faf Du Plessis",
+      "usable_images": 7
+    },
+    {
+      "slug": "fakhar_zaman",
+      "name": "Fakhar Zaman",
+      "usable_images": 6
+    },
+    {
+      "slug": "hemang_badani",
+      "name": "Hemang Badani",
+      "usable_images": 16
+    },
+    {
+      "slug": "javagal_srinath",
+      "name": "Javagal Srinath",
+      "usable_images": 21
+    },
+    {
+      "slug": "jonny_bairstow",
+      "name": "Jonny Bairstow",
+      "usable_images": 6
+    },
+    {
+      "slug": "jos_buttler",
+      "name": "Jos Buttler",
+      "usable_images": 6
+    },
+    {
+      "slug": "karun_nair",
+      "name": "Karun Nair",
+      "usable_images": 18
+    },
+    {
+      "slug": "lungi_ngidi",
+      "name": "Lungi Ngidi",
+      "usable_images": 6
+    },
+    {
+      "slug": "manish_pandey",
+      "name": "Manish Pandey",
+      "usable_images": 22
+    },
+    {
+      "slug": "mayank_agarwal",
+      "name": "Mayank Agarwal",
+      "usable_images": 18
+    },
+    {
+      "slug": "murali_vijay",
+      "name": "Murali Vijay",
+      "usable_images": 23
+    },
+    {
+      "slug": "mushfiqur_rahim",
+      "name": "Mushfiqur Rahim",
+      "usable_images": 6
+    },
+    {
+      "slug": "nayan_mongia",
+      "name": "Nayan Mongia",
+      "usable_images": 19
+    },
+    {
+      "slug": "nicholas_pooran",
+      "name": "Nicholas Pooran",
+      "usable_images": 4
+    },
+    {
+      "slug": "quinton_de_kock",
+      "name": "Quinton De Kock",
+      "usable_images": 7
+    },
+    {
+      "slug": "samiullah_shinwari",
+      "name": "Samiullah Shinwari",
+      "usable_images": 7
+    },
+    {
+      "slug": "sarfaraz_ahmed",
+      "name": "Sarfaraz Ahmed",
+      "usable_images": 7
+    },
+    {
+      "slug": "shadab_khan",
+      "name": "Shadab Khan",
+      "usable_images": 6
+    },
+    {
+      "slug": "shimron_hetmyer",
+      "name": "Shimron Hetmyer",
+      "usable_images": 7
+    },
+    {
+      "slug": "tabraiz_shamsi",
+      "name": "Tabraiz Shamsi",
+      "usable_images": 6
+    },
+    {
+      "slug": "venkatesh_prasad",
+      "name": "Venkatesh Prasad",
+      "usable_images": 20
+    },
+    {
+      "slug": "wasim_jaffer",
+      "name": "Wasim Jaffer",
+      "usable_images": 21
+    }
+  ],
+  "provenance_and_licence_note": "Kaggle image datasets carry CC0 or Original Authors labels, but uploaders scraped web imagery without verifiable photographer attribution. Used strictly for non-commercial academic ML evaluation. InsightFace buffalo_l pretrained weights are licensed for non-commercial research only.",
+  "splits_summary": {
+    "train": 1179,
+    "validation": 255,
+    "test": 254,
+    "validation_unknown": 184,
+    "test_unknown": 213
+  },
+  "unknown_split_identities": {
+    "validation_unknown": 16,
+    "test_unknown": 16
+  },
+  "total_usable_international_images": 410
+}

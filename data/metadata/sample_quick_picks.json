@@ -1,0 +1,538 @@
+[
+  {
+    "slug": "virat_kohli",
+    "filename": "virat_kohli.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Virat Kohli/Image_13.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "rohit_sharma",
+    "filename": "rohit_sharma.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Rohit Sharma/Image_12.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ms_dhoni",
+    "filename": "ms_dhoni.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/M.S. Dhoni1/Image_21.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jasprit_bumrah",
+    "filename": "jasprit_bumrah.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Jasprit Bumrah/Image_5.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "kane_williamson",
+    "filename": "kane_williamson.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/kane_williamson/071977a621.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "david_warner",
+    "filename": "david_warner.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/david_warner/e59b8ccee9.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ben_stokes",
+    "filename": "ben_stokes.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/ben_stokes/5066f908e0.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "dale_steyn",
+    "filename": "dale_steyn.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/dale_steyn/057eb26764.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "rashid_khan",
+    "filename": "rashid_khan.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/rashid_khan/0d1c06c601.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "_multi_huddle",
+    "label": "Group Huddle (Multi-Face)",
+    "filename": "_multi_huddle.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Bhuvneshwar Kumar/Image_25.jpg",
+    "split": "unseen_group"
+  },
+  {
+    "slug": "_unknown_test",
+    "label": "Unregistered Player (Unknown)",
+    "filename": "_unknown_test.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/mushfiqur_rahim/311f23c9fd.jpg",
+    "split": "test_unknown"
+  },
+  {
+    "slug": "adam_zampa",
+    "filename": "adam_zampa.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/adam_zampa/2efaba2832.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "adil_rashid",
+    "filename": "adil_rashid.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/adil_rashid/5feeec19b6.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ajinkya_rahane",
+    "filename": "ajinkya_rahane.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Ajinkya Rahane/Image_21.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "alex_carey",
+    "filename": "alex_carey.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/alex_carey/dbd35498fd.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "andre_russell",
+    "filename": "andre_russell.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/andre_russell/95bef3c664.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "angelo_mathews",
+    "filename": "angelo_mathews.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/angelo_mathews/3acfa60707.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "anil_kumble",
+    "filename": "anil_kumble.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Anil Kumble1/Image_1.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "anrich_nortje",
+    "filename": "anrich_nortje.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/anrich_nortje/2af7f73a36.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ashish_nehra",
+    "filename": "ashish_nehra.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Ashish Nehra1/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "axar_patel",
+    "filename": "axar_patel.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Axar Patel/Image_1.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "bhuvneshwar_kumar",
+    "filename": "bhuvneshwar_kumar.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Bhuvneshwar Kumar/Image_22.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "cheteshwar_pujara",
+    "filename": "cheteshwar_pujara.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Cheteshwar Pujara/Image_17.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "deepak_chahar",
+    "filename": "deepak_chahar.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Deepak Chahar/Image_13.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "dinesh_karthik",
+    "filename": "dinesh_karthik.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Dinesh Karthik/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "eoin_morgan",
+    "filename": "eoin_morgan.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/eoin_morgan/2e05ab62b0.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "gautam_gambhir",
+    "filename": "gautam_gambhir.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Gautam Gambhir/Image_15.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "gulbadin_naib",
+    "filename": "gulbadin_naib.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/gulbadin_naib/45a61504c5.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "harbhajan_singh",
+    "filename": "harbhajan_singh.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Harbhajan Singh1/Image_1.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "hardik_pandya",
+    "filename": "hardik_pandya.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Hardik Pandya/Image_14.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "imam_ul_haq",
+    "filename": "imam_ul_haq.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/imam-ul-haq/3092f48982.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "irfan_pathan",
+    "filename": "irfan_pathan.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Irfan Pathan/Image_21.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ishan_kishan",
+    "filename": "ishan_kishan.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Ishan Kishan/Image_14.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ishant_sharma",
+    "filename": "ishant_sharma.png",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Ishant Sharma/Image_12.png",
+    "split": "test"
+  },
+  {
+    "slug": "isuru_udana",
+    "filename": "isuru_udana.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/isuru_udana/05dacbf852.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jason_behrendorff",
+    "filename": "jason_behrendorff.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/jason_behrendorff/3bc06d1af8.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jason_holder",
+    "filename": "jason_holder.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/jason_holder/8b1f766237.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jason_roy",
+    "filename": "jason_roy.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/jason_roy/b16e91be4a.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jeevan_mendis",
+    "filename": "jeevan_mendis.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/jeevan_mendis/275e3751a7.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jhulan_goswami",
+    "filename": "jhulan_goswami.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Jhulan Goswami/Image_13.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "joe_root",
+    "filename": "joe_root.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/joe_root/2e8b4a4864.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "jp_duminy",
+    "filename": "jp_duminy.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/jp_duminy/8a2d6d30aa.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "kapil_dev",
+    "filename": "kapil_dev.png",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Kapil Dev/Image_11.png",
+    "split": "test"
+  },
+  {
+    "slug": "kedar_jadhav",
+    "filename": "kedar_jadhav.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Kedar Jadhav/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "kemar_roach",
+    "filename": "kemar_roach.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/kemar_roach/04dfbf0c8b.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "kl_rahul",
+    "filename": "kl_rahul.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/KL Rahul/Image_1.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "kuldeep_yadav",
+    "filename": "kuldeep_yadav.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Kuldeep Yadav/Image_1.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "kusal_perera",
+    "filename": "kusal_perera.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/kusal_perera/7b43ea38a4.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "lasith_malinga",
+    "filename": "lasith_malinga.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/lasith_malinga/684bda2ece.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "marcus_stoinis",
+    "filename": "marcus_stoinis.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/marcus_stoinis/4cd670e546.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "mitchell_starc",
+    "filename": "mitchell_starc.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/mitchell_starc/203c4b88bd.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "moeen_ali",
+    "filename": "moeen_ali.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/moeen_ali/0512b04923.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "mohammad_hafeez",
+    "filename": "mohammad_hafeez.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/mohammad_hafeez/209493acbd.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "mohammed_shami",
+    "filename": "mohammed_shami.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Mohammed Shami/Image_1.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "mohammed_siraj",
+    "filename": "mohammed_siraj.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Mohammed Siraj/Image_12.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "mujeeb_ur_rahman",
+    "filename": "mujeeb_ur_rahman.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/mujeeb_ur_rahman/41cd11d28f.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "nathan_coulter_nile",
+    "filename": "nathan_coulter_nile.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/nathan_coulter-nile/93f0224a62.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "pat_cummins",
+    "filename": "pat_cummins.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/pat_cummins/0acbbcbe9a.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "prithvi_shaw",
+    "filename": "prithvi_shaw.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Prithvi Shaw/Image_2.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "rahul_dravid",
+    "filename": "rahul_dravid.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Rahul Dravid2/Image_12.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ravichandran_ashwin",
+    "filename": "ravichandran_ashwin.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Ravichandran Ashwin/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ravindra_jadeja",
+    "filename": "ravindra_jadeja.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Ravindra Jadeja/Image_21.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "rishabh_pant",
+    "filename": "rishabh_pant.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Rishabh Pant/Image_23.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "ross_taylor",
+    "filename": "ross_taylor.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/ross_taylor/1c0fe06570.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "sachin_tendulkar",
+    "filename": "sachin_tendulkar.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Sachin Tendulkar/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "sanju_samson",
+    "filename": "sanju_samson.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Sanju Samson/Image_15.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "shakib_al_hasan",
+    "filename": "shakib_al_hasan.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/shakib_al_hasan/2d3a6ed76f.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "shardul_thakur",
+    "filename": "shardul_thakur.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Shardul Thakur/Image_7.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "shikhar_dhawan",
+    "filename": "shikhar_dhawan.jpg",
+    "source_raw_path": "data/raw/omkar_india/images/shikhar_dhawan/408e4c29f8.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "shoaib_malik",
+    "filename": "shoaib_malik.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/shoaib_malik/9ce50fde32.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "shreyas_iyer",
+    "filename": "shreyas_iyer.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Shreyas Iyer/Image_10.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "shubman_gill",
+    "filename": "shubman_gill.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Shubman Gill/Image_10.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "smriti_mandhana",
+    "filename": "smriti_mandhana.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Smriti Mandhana/Image_11.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "sourav_ganguly",
+    "filename": "sourav_ganguly.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Sourav Ganguly1/Image_3.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "steve_smith",
+    "filename": "steve_smith.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/steve_smith/62b3069ff2.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "sunil_gavaskar",
+    "filename": "sunil_gavaskar.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Sunil Gavaskar/Image_15.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "suresh_raina",
+    "filename": "suresh_raina.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Suresh Raina/Image_22.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "suryakumar_yadav",
+    "filename": "suryakumar_yadav.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Suryakumar Yadav/Image_15.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "thisara_perera",
+    "filename": "thisara_perera.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/thisara_perera/d5e789bd50.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "tom_curran",
+    "filename": "tom_curran.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/tom_curran/1c011cecdd.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "trent_boult",
+    "filename": "trent_boult.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/trent_boult/0955b3c5bf.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "umesh_yadav",
+    "filename": "umesh_yadav.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Umesh Yadav/Image_11.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "vijay_shankar",
+    "filename": "vijay_shankar.jpg",
+    "source_raw_path": "data/raw/omkar_faces/images/vijay_shankar/c7cc702f84.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "virender_sehwag",
+    "filename": "virender_sehwag.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Virender Sehwag2/Image_10.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "vvs_laxman",
+    "filename": "vvs_laxman.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/V. V. S. Laxman/Image_7.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "washington_sundar",
+    "filename": "washington_sundar.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Washington Sundar/Image_20.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "yuvraj_singh",
+    "filename": "yuvraj_singh.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Yuvraj Singh1/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "yuzvendra_chahal",
+    "filename": "yuzvendra_chahal.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Yuzvendra Chahal/Image_16.jpg",
+    "split": "test"
+  },
+  {
+    "slug": "zaheer_khan",
+    "filename": "zaheer_khan.jpg",
+    "source_raw_path": "data/raw/avirat/indian cricketer/Zaheer Khan1/Image_18.jpg",
+    "split": "test"
+  }
+]
