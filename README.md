@@ -123,6 +123,8 @@ Measured on **Linux x86_64 (`13th Gen Intel Core i5-13500H`, 16 GiB RAM, integra
 
 *(Group photos with multiple faces scale linearly with face count during embedding extraction.)*
 
+See [docs/EVALUATION_REPORT.md](docs/EVALUATION_REPORT.md) for the complete detector, classifier, open-set, and degradation stress-test breakdown.
+
 ---
 
 ## Screenshots
